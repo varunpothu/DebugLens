@@ -36,7 +36,7 @@ jobs:
           test -n "$BUDGET_ALERT_EMAIL" || { echo "::error::Set repository variable BUDGET_ALERT_EMAIL to receive cost alerts."; exit 1; }
 
       - name: Configure short-lived AWS credentials through OIDC
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
           aws-region: eu-west-2
